@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "182823239849",
+    "project_id": "aap-f49e3",
+    "storage_bucket": "aap-f49e3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:182823239849:android:b525fa9ef92c76a2a369b8",
+        "android_client_info": {
+          "package_name": "com.example.music_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApNKwULO6Fyf3GFyZqhtX4gYm48ukUtLg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
